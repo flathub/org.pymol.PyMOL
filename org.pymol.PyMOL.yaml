@@ -68,8 +68,8 @@ modules:
       - /share/hdf5_examples
     sources:
       - type: archive
-        url: https://github.com/HDFGroup/hdf5/archive/refs/tags/hdf5-1.14.6.tar.gz
-        sha256: 6df53f84376d87e96eeb255703e3b1a348fc08a48e06e37053f1bfb379970189
+        url: https://github.com/HDFGroup/hdf5/archive/refs/tags/2.3.1.tar.gz
+        sha256: 2bd001544e1983aded240594d362ea774973ed75573f50ebb664574e31c61c08
         x-checker-data:
           type: anitya
           project-id: 1303
